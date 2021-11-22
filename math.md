@@ -1,9 +1,9 @@
 # Math (수학)
 
 [백준 문제집](https://www.acmicpc.net/workbook/view/6781)
-|          순번          |        추천 문제         |        문제 번호         |        문제 이름         |         난이도          |        풀이 링크         |
+|          순번          |        추천 문제         |        문제 번호         |        문제 이름         |         난이도          |       상태         |
 | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: |
-| 00 |  :heavy_check_mark:  | <a href="https://www.acmicpc.net/problem/5618" target="_blank">5618</a> | <a href="https://www.acmicpc.net/problem/5618" target="_blank">공약수</a> | <img height="25px" width="25px" src="https://static.solved.ac/tier_small/3.svg"/> |  |
+| 00 |  :heavy_check_mark:  | <a href="https://www.acmicpc.net/problem/5618" target="_blank">5618</a> | <a href="https://www.acmicpc.net/problem/5618" target="_blank">공약수</a> | <img height="25px" width="25px" src="https://static.solved.ac/tier_small/3.svg"/> |  :heavy_check_mark:   |
 | 01 |  :heavy_check_mark:  | <a href="https://www.acmicpc.net/problem/22864" target="_blank">22864</a> | <a href="https://www.acmicpc.net/problem/22864" target="_blank">피로도</a> | <img height="25px" width="25px" src="https://static.solved.ac/tier_small/3.svg"/> |                      |
 | 02 |  :heavy_check_mark:  | <a href="https://www.acmicpc.net/problem/2745" target="_blank">2745</a> | <a href="https://www.acmicpc.net/problem/2745" target="_blank">진법 변환</a> | <img height="25px" width="25px" src="https://static.solved.ac/tier_small/4.svg"/> |  |
 | 03 |  :heavy_check_mark:  | <a href="https://www.acmicpc.net/problem/1110" target="_blank">1110</a> | <a href="https://www.acmicpc.net/problem/1110" target="_blank">더하기 사이클</a> | <img height="25px" width="25px" src="https://static.solved.ac/tier_small/5.svg"/> |  |
