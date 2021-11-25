@@ -6,10 +6,10 @@
 | 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 |  |
 | 02 | Tree | 트리 | [바로가기](./tree) | 15 | 44 | 1 |
 | 03 | Math | 수학 | [바로가기](./math) | 18 | 29 | 1 |
-| 04 | Greedy | 탐욕법 | [바로가기](./greedy) | 27 | 62 |  |
-| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 | |
+| 04 | Greedy | 탐욕법 | [바로가기](./greedy) | 27 | 62 | 1 |
+| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 |1 |
 | 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](./dynamic_programming_2) | 28 | 81 | |
-| 07 | Two Pointer | 투 포인터 | [바로가기](./two_pointer) | 14 | 37 | |
+| 07 | Two Pointer | 투 포인터 | [바로가기](./two_pointer) | 14 | 37 |1 |
 | 08 | Implementation | 구현 | [바로가기](./implementation) | 30 | 51 |  |
 | 09 | Graph Traversal | 그래프 탐색 | [바로가기](./graph_traversal) | 31 | 96 |  |
 | 10 | Brute Force | 완전탐색 | [바로가기](./brute_force) | 33 | 94 ||
