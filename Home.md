@@ -4,15 +4,15 @@
 | :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|
 | 00 | Data Structure | 자료구조 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/data_structure) | 16 | 25 | 1 |
 | 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 |  |
-| 02 | Tree | 트리 | [바로가기](./tree) | 15 | 44 | 1 |
-| 03 | Math | 수학 | [바로가기](./math) | 18 | 29 | 1 |
-| 04 | Greedy | 탐욕법 | [바로가기](./greedy) | 27 | 62 | 1 |
-| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 |1 |
-| 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](./dynamic_programming_2) | 28 | 81 | |
-| 07 | Two Pointer | 투 포인터 | [바로가기](./two_pointer) | 14 | 37 |1 |
-| 08 | Implementation | 구현 | [바로가기](./implementation) | 30 | 51 |  |
-| 09 | Graph Traversal | 그래프 탐색 | [바로가기](./graph_traversal) | 31 | 96 |  |
-| 10 | Brute Force | 완전탐색 | [바로가기](./brute_force) | 33 | 94 ||
+| 02 | Tree | 트리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/tree) | 15 | 44 | 1 |
+| 03 | Math | 수학 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/math) | 18 | 29 | 1 |
+| 04 | Greedy | 탐욕법 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/greedy) | 27 | 62 | 1 |
+| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_1) | 27 | 80 |1 |
+| 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_2) | 28 | 81 | |
+| 07 | Two Pointer | 투 포인터 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/two_pointer) | 14 | 37 |1 |
+| 08 | Implementation | 구현 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/implementation) | 30 | 51 |  |
+| 09 | Graph Traversal | 그래프 탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/graph_traversal) | 31 | 96 |  |
+| 10 | Brute Force | 완전탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/brute_force) | 33 | 94 ||
 | 11 | Simulation | 시뮬레이션 | [바로가기](./simulation) | 30 | 48 | |
 | 12 | Binary Search | 이분탐색 | [바로가기](./binary_search) | 20 | 66 | |
 | 13 | Backtracking | 백트래킹 | [바로가기](./backtracking) | 28 | 75 | |
