@@ -13,9 +13,9 @@
 | 08 | Implementation | 구현 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/implementation) | 30 | 51 | 1 |
 | 09 | Graph Traversal | 그래프 탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/graph_traversal) | 31 | 96 | 1 |
 | 10 | Brute Force | 완전탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/brute_force) | 33 | 94 |1|
-| 11 | Simulation | 시뮬레이션 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/simulation) | 30 | 48 | |
-| 12 | Binary Search | 이분탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/binary_search) | 20 | 66 | |
-| 13 | Backtracking | 백트래킹 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/backtracking) | 28 | 75 | |
+| 11 | Simulation | 시뮬레이션 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/simulation) | 30 | 48 |1|
+| 12 | Binary Search | 이분탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/binary_search) | 20 | 66 |1|
+| 13 | Backtracking | 백트래킹 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/backtracking) | 28 | 75 |1|
 | 14 | Divide and conquer | 분할정복 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/divide_and_conquer) | 08 | 18 | |
 | 15 | Prefix Sum | 누적 합 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/prefix_sum) | 11 | 32 |  |
 | 16 | String | 문자열 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/string) | 19 | 65 | |
