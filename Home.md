@@ -19,9 +19,9 @@
 | 14 | Divide and conquer | 분할정복 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/divide_and_conquer) | 08 | 18 |1|
 | 15 | Prefix Sum | 누적 합 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/prefix_sum) | 11 | 32 | 1 |
 | 16 | String | 문자열 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/string) | 19 | 65 |1|
-| 17 | Shortest Path | 최단거리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/shortest_path) | 18 | 53 | |
-| 18 | Topological Sorting | 위상정렬 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/topological_sorting) | 05 | 14 |  |
-| 19 | Disjoint Set | 분리 집합 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/disjoint_set) | 06 | 20 | |
+| 17 | Shortest Path | 최단거리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/shortest_path) | 18 | 53 |1|
+| 18 | Topological Sorting | 위상정렬 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/topological_sorting) | 05 | 14 |1|
+| 19 | Disjoint Set | 분리 집합 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/disjoint_set) | 06 | 20 |1|
 | 20 | Minimum Spanning Tree(MST) | 최소 스패닝 트리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/minimum_spanning_tree) | 08 | 24 |  |
 | 21 | Trie | 트라이 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/trie) | 05 | 09 |  |
 | 22 | Dynamic Programming On Trees | 트리디피 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_on_trees) | 04 | 08 |  |
