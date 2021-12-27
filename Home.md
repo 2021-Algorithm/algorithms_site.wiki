@@ -1,7 +1,7 @@
 ## 유형별 문제
 [이번주 백준 문제](https://github.com/2021-Algorithm/algorithms_site/projects/4#column-16900236)
 
-[이번주 프로그래머스 문제](https://github.com/2021-Algorithm/algorithms_site/projects/3#column-15326589)
+[이번주 프로그래머스 문제](https://github.com/2021-Algorithm/algorithms_site/projects/3#column-15326590)
 
 [코딩테스트대비문제집 출처](https://github.com/tony9402/baekjoon)
 | 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  상태             |
