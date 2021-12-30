@@ -10,10 +10,10 @@
 | 01 | Data Structure 2 | 자료구조 2 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/data_structure2) | 11 | 21 | 1 |
 | 02 | Tree | 트리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/tree) | 15 | 44 | 2 |
 | 03 | Math | 수학 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/math) | 18 | 29 | 2 |
-| 04 | Greedy | 탐욕법 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/greedy) | 27 | 62 | 1 |
-| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_1) | 27 | 80 |1 |
+| 04 | Greedy | 탐욕법 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/greedy) | 27 | 62 | 2 |
+| 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_1) | 27 | 80 |2 |
 | 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/dynamic_programming_2) | 28 | 81 | 1|
-| 07 | Two Pointer | 투 포인터 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/two_pointer) | 14 | 37 |1 |
+| 07 | Two Pointer | 투 포인터 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/two_pointer) | 14 | 37 |2 |
 | 08 | Implementation | 구현 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/implementation) | 30 | 51 | 1 |
 | 09 | Graph Traversal | 그래프 탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/graph_traversal) | 31 | 96 | 1 |
 | 10 | Brute Force | 완전탐색 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/brute_force) | 33 | 94 |1|
