@@ -4,9 +4,9 @@
 [이번주 프로그래머스 문제](https://github.com/2021-Algorithm/algorithms_site/projects/3#column-15326590)
 
 [코딩테스트대비문제집 출처](https://github.com/tony9402/baekjoon)
-| 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  상태             |
-| :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|
-| 00 | Data Structure | 자료구조 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/data_structure) | 16 | 25 | 2 |
+| 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  푼 문제 | 상태            |
+| :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|:--:|
+| 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |
 | 01 | Data Structure 2 | 자료구조 2 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/data_structure2) | 11 | 21 | 1 |
 | 02 | Tree | 트리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/tree) | 15 | 44 | 2 |
 | 03 | Math | 수학 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/math) | 18 | 29 | 2 |
