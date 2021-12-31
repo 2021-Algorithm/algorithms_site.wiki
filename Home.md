@@ -7,7 +7,7 @@
 | 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  푼 문제 | 상태            |
 | :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|:--:|
 | 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |
-| 01 | Data Structure 2 | 자료구조 2 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/data_structure2) | 11 | 21 | 1 |
+| 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 | 1 |
 | 02 | Tree | 트리 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/tree) | 15 | 44 | 2 |
 | 03 | Math | 수학 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/math) | 18 | 29 | 2 |
 | 04 | Greedy | 탐욕법 | [바로가기](https://github.com/tony9402/baekjoon/tree/main/greedy) | 27 | 62 | 2 |
