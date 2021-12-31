@@ -8,8 +8,8 @@
 | :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|:--:|
 | 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |
 | 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 | 1 |
-| 02 | Tree | 트리 | (./tree) | 15 | 44 | 2 |
-| 03 | Math | 수학 | (./math) | 18 | 29 | 2 |
+| 02 | Tree | 트리 | [바로가기](./tree) | 15 | 44 | 2 |
+| 03 | Math | 수학 | [바로가기](./math) | 18 | 29 | 2 |
 | 04 | Greedy | 탐욕법 | [바로가기](./greedy) | 27 | 62 | 2 |
 | 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 |2 |
 | 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](./dynamic_programming_2) | 28 | 81 | 1|
