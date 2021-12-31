@@ -14,12 +14,12 @@
 | 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 |2 |
 | 06 | Dynamic Programming 2 | 동적계획법 2 | [바로가기](./dynamic_programming_2) | 28 | 81 | 1|
 | 07 | Two Pointer | 투 포인터 | [바로가기](./two_pointer) | 14 | 37 |2 |
-| 08 | Implementation | 구현 | [바로가기](./implementation) | 30 | 51 | 1 |
-| 09 | Graph Traversal | 그래프 탐색 | [바로가기](./graph_traversal) | 31 | 96 | 1 |
-| 10 | Brute Force | 완전탐색 | [바로가기](./brute_force) | 33 | 94 |1|
-| 11 | Simulation | 시뮬레이션 | [바로가기](./simulation) | 30 | 48 |1|
-| 12 | Binary Search | 이분탐색 | [바로가기](./binary_search) | 20 | 66 |1|
-| 13 | Backtracking | 백트래킹 | [바로가기](./backtracking) | 28 | 75 |1|
+| 08 | Implementation | 구현 | [바로가기](./implementation) | 30 | 51 | 1 | 🍜 |
+| 09 | Graph Traversal | 그래프 탐색 | [바로가기](./graph_traversal) | 31 | 96 | 1 |🍜 |
+| 10 | Brute Force | 완전탐색 | [바로가기](./brute_force) | 33 | 94 |1| 🍫 🎄|
+| 11 | Simulation | 시뮬레이션 | [바로가기](./simulation) | 30 | 48 |1|🍫 🎄|
+| 12 | Binary Search | 이분탐색 | [바로가기](./binary_search) | 20 | 66 |1| 🍫 🎄 |
+| 13 | Backtracking | 백트래킹 | [바로가기](./backtracking) | 28 | 75 |1| 🍫 🎄 |
 | 14 | Divide and conquer | 분할정복 | [바로가기](./divide_and_conquer) | 08 | 18 |1|
 | 15 | Prefix Sum | 누적 합 | [바로가기](./prefix_sum) | 11 | 32 | 1 |
 | 16 | String | 문자열 | [바로가기](./string) | 19 | 65 |1|
