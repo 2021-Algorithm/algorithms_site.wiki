@@ -6,9 +6,9 @@
 [코딩테스트대비문제집 출처](https://github.com/tony9402/baekjoon)
 | 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  푼 문제 | 상태            |
 | :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|:--:|
-| 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |
-| 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 | 1 |
-| 02 | Tree | 트리 | [바로가기](./tree) | 15 | 44 | 2 |
+| 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |🍫
+| 01 | Data Structure 2 | 자료구조 2 | [바로가기](./data_structure2) | 11 | 21 | 1 |🍫
+| 02 | Tree | 트리 | [바로가기](./tree) | 15 | 44 | 2 |🍫
 | 03 | Math | 수학 | [바로가기](./math) | 18 | 29 | 2 |
 | 04 | Greedy | 탐욕법 | [바로가기](./greedy) | 27 | 62 | 2 |
 | 05 | Dynamic Programming 1 | 동적계획법 1 | [바로가기](./dynamic_programming_1) | 27 | 80 |2 |
@@ -20,12 +20,12 @@
 | 11 | Simulation | 시뮬레이션 | [바로가기](./simulation) | 30 | 48 |2||
 | 12 | Binary Search | 이분탐색 | [바로가기](./binary_search) | 20 | 66 |2|  |
 | 13 | Backtracking | 백트래킹 | [바로가기](./backtracking) | 28 | 75 |2|   |
-| 14 | Divide and conquer | 분할정복 | [바로가기](./divide_and_conquer) | 08 | 18 |1|🍫
-| 15 | Prefix Sum | 누적 합 | [바로가기](./prefix_sum) | 11 | 32 | 1 |🍫
-| 16 | String | 문자열 | [바로가기](./string) | 19 | 65 |1|🍫
-| 17 | Shortest Path | 최단거리 | [바로가기](./shortest_path) | 18 | 53 |1|🍫
-| 18 | Topological Sorting | 위상정렬 | [바로가기](./topological_sorting) | 05 | 14 |1|🍫
-| 19 | Disjoint Set | 분리 집합 | [바로가기](./disjoint_set) | 06 | 20 |1|🍫
-| 20 | Minimum Spanning Tree(MST) | 최소 스패닝 트리 | [바로가기](./minimum_spanning_tree) | 08 | 24 | 1 |
-| 21 | Trie | 트라이 | [바로가기](./trie) | 05 | 09 | 1 |
-| 22 | Dynamic Programming On Trees | 트리디피 | [바로가기](./dynamic_programming_on_trees) | 04 | 08 | 1 |
+| 14 | Divide and conquer | 분할정복 | [바로가기](./divide_and_conquer) | 08 | 18 |2|
+| 15 | Prefix Sum | 누적 합 | [바로가기](./prefix_sum) | 11 | 32 | 1 |
+| 16 | String | 문자열 | [바로가기](./string) | 19 | 65 |1|
+| 17 | Shortest Path | 최단거리 | [바로가기](./shortest_path) | 18 | 53 |2|
+| 18 | Topological Sorting | 위상정렬 | [바로가기](./topological_sorting) | 05 | 14 |2|
+| 19 | Disjoint Set | 분리 집합 | [바로가기](./disjoint_set) | 06 | 20 |2|
+| 20 | Minimum Spanning Tree(MST) | 최소 스패닝 트리 | [바로가기](./minimum_spanning_tree) | 08 | 24 | 1 |🍫
+| 21 | Trie | 트라이 | [바로가기](./trie) | 05 | 09 | 1 |🍫
+| 22 | Dynamic Programming On Trees | 트리디피 | [바로가기](./dynamic_programming_on_trees) | 04 | 08 | 1 |🍫
