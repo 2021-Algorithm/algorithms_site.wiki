@@ -1,9 +1,12 @@
 ## 유형별 문제
-[이번주 백준 문제](https://github.com/choitree/stampAndMemo/wiki/)
 
-[이번주 프로그래머스 문제](https://github.com/2021-Algorithm/algorithms_site/projects/3#column-15326590)
  🎄🍜
+<br>
+
+[이번주 프로그래머스 문제](https://github.com/2021-Algorithm/algorithms_site/projects/5)
+
 [코딩테스트대비문제집 출처](https://github.com/tony9402/baekjoon)
+
 | 순번 | Tag                          | 태그                | 문제집    | 추천 문제 수 | 총 문제 수 |  푼 문제 | 상태            |
 | :--: | :--------------------------: | :-----------------: | :------:  | :---------:  | :------: |:---------------:|:--:|
 | 00 | Data Structure | 자료구조 | [바로가기](./data_structure) | 16 | 25 | 2 |🍫
